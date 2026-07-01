@@ -1,0 +1,341 @@
+
+
+
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    background-color: rgb(222, 244, 246);
+}
+.Home{
+    height:1625px;
+    width:1350px;
+   background-color: rgb(244, 242, 246);
+   margin-left: 6%;
+   margin-top: 4%;
+   border-radius: 2%;
+}
+h1{
+    margin-top: 30px;
+    text-align:left;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+   padding: 38px;
+   margin-bottom: 37px;
+   font-size: 40px;
+   width: 50%;
+   position: sticky;
+}
+
+.input{
+    display: flex;
+    gap:40px;
+    margin-left: 30px;
+    font-weight: bold;
+    margin-top: 6%;
+    
+}
+ /* #inp1{
+    padding:13px;
+    width:270px;
+  border-radius: 10px;
+  box-shadow: 1px 2px 7px rgb(116, 214, 223);;
+      font-size: 15px;
+       border-color: rgb(215, 215, 197);
+         border-style: solid;
+         margin-left: 15px;
+         font-weight: bold; */
+
+
+
+#inp2,#inp1,#inp3{
+    padding:13px;
+    width:170px;
+     padding:13px;
+       border-radius: 10px;
+          box-shadow: 1px 2px 7px rgb(116, 214, 223);
+         font-size: 15px;
+         border-color: rgb(215, 215, 197);
+         border-style: solid;
+
+}
+
+#category{
+    height: 50px;
+     padding:4px;
+    width:170px;
+      border-radius: 10px;
+         box-shadow: 1px 2px 7px rgb(116, 214, 223); 
+            font-size: 15px;
+             border-color: rgb(215, 215, 197);
+         border-style: solid;
+         margin-top: 17px;
+
+
+}
+
+#add{
+     padding:11px;
+    width:170px;
+    margin-left: 70px;
+      border-radius: 10px;
+        box-shadow: 1px 2px 7px rgb(116, 214, 223);
+            font-size: 15px;
+            background-color: rgb(10, 205, 130);
+            color: aliceblue;
+             border-color: rgb(215, 215, 197);
+         border-style: solid;
+          font-weight: bold;
+          margin-right:40px ;
+
+}
+h3{
+    margin-top: 3.5%;
+    margin-bottom: 12px;
+
+}
+
+.table-wrapper{
+    overflow-x:auto;
+}
+.expence-table {
+    width: 95%;
+    border-collapse: collapse;
+    margin-left: 2%;
+}
+
+.expence-table th {
+    padding: 15px;
+   background-color: rgb(222, 244, 246);
+    color: rgb(13, 11, 11);
+     font-size:15px ;
+     font-weight: bold;
+    
+  
+}
+
+.expence-table td {
+    padding: 10px;
+    text-align: center;
+   
+}
+
+.expence-table tr {
+    border-bottom: 1px solid #ddd;
+}
+
+.expence-table tbody tr:hover {
+    background-color: #f5f5f5;
+}
+
+#btn2{
+    width:35%;
+    padding: 8px;
+      border-radius: 10px;
+      background-color: rgb(233, 189, 196);
+      color: rgb(212, 38, 84);
+    font-size: medium;
+    font-weight: bold;
+   
+    border: solid aliceblue;;
+}
+
+.total-section{
+    height: 75px;
+    width: 200px;
+    background-color:rgb(206, 227, 216);
+    position:absolute;
+    position: fixed;
+    top:9%;
+    left: 80%;
+          border-radius: 10px;
+              border: solid rgb(153, 240, 210);
+              margin-right: 20px;
+              margin-top: 10px
+              ;
+              transform: scale(1.2);
+              transition: 3s;
+
+              /* filter: blur(50px);
+              animation: spin 2s linear infinite;
+              z-index:1;*/
+} 
+h3{
+color: rgb(52, 128, 61);
+}
+tbody tr:hover{
+    background:#f5f5f5;
+}
+.delete-btn{
+    background-color: #f6c2cb;
+    color: crimson;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.delete-btn:hover {
+    background: #ea9cb2;
+    transform: scale(1.05);
+}
+#doneBtn {
+    position: absolute;
+    padding: 10px 12px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 1090px;
+    font-size: 15px;
+    transition: 0.2s ease;
+    margin-top: 10px;
+   
+}
+
+#doneBtn:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+
+.pagebtn{
+  
+    position: absolute;
+       position: fixed;
+    top:93%;
+    text-align: center;
+    margin-left: 38%;
+
+
+}
+
+#homebtn{
+    padding: 12px;
+    width: 110px;
+    margin-right: 50px;
+    border-radius: 6px;
+    box-shadow: 2px 3px 7px  rgb(116, 214, 223);
+    background-color: #f5f0a6;
+    font-weight: bold;
+    border: 1.5px solid brown;
+     font-size: medium;
+
+
+}
+#homebtn:hover {
+    background: #e3dc83;
+    transform: scale(1.05);
+    color: #975004;
+    cursor: pointer;
+}
+
+#historybtn{
+    padding: 10px;
+    width: 110px;
+    margin-right: 50px;
+    border-radius: 6px;
+    box-shadow: 2px 3px 7px  rgb(116, 214, 223);
+    background-color: #a4cded;
+    color: rgb(30, 30, 23);
+    font-weight: bold;
+    font-size: medium;
+    border: 1.5px solid blue;
+
+}
+#historybtn:hover {
+    background: #e3dc83;
+    transform: scale(1.05);
+    color: #975004;
+}
+
+#historySec{
+  display:none;
+}
+
+.container{
+     height:1625px;
+    width:1350px;
+   background-color: rgb(244, 242, 246);
+   margin-left: 6%;
+   margin-top: 4%;
+   border-radius: 2%;
+}
+.container h2{
+        margin-top: 10px;
+    text-align:left;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+   padding: 48px;
+   margin-bottom: 37px;
+   font-size: 40px;
+   width: 50%;
+   position: sticky;
+}
+#clear{
+        background-color: #f6c2cb;
+    color: crimson;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+    box-shadow: 2px 3px 7px darkslategrey;
+    position: absolute;
+    top:90px;
+    left: 79%;
+}
+
+
+.historyBody {
+    width: 70%;
+    border-collapse: collapse;
+    margin-left: 2%;
+}
+
+.historyBody th {
+ 
+    padding: 15px;
+   background-color: rgb(222, 244, 246);
+    color: rgb(13, 11, 11);
+     font-size:15px ;
+     font-weight: bold;
+}
+
+.historyBody td {
+    padding: 10px;
+    text-align: center;
+}
+.monthTot{
+  height:100px;
+    width: 175px;
+    background-color:rgb(151, 169, 228);
+    position:absolute;
+    position: fixed;
+    top:23%;
+    left: 80%;
+          border-radius: 10px;
+              border: solid rgb(92, 78, 249);
+              margin-right: 20px;
+              margin-top: 10px
+              ;
+              transform: scale(1.2);
+              transition: 3s;
+              text-align: center;
+}
+.monthTot h3{
+    color: #000;
+
+}
+.monthTot h2{
+    font-size: 30px;
+    margin-top: 5px;
+    padding: 0;
+    padding-left: 14px;
+    color: #0056b3;
+}
+}

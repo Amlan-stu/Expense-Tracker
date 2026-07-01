@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Own Expance Tracker</title>
+       <link rel="stylesheet" href="dream1.css">
+           <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+            <div class="pagebtn">
+          <button id="homebtn">🏠 Home  </button>
+          <button id="historybtn">📅 History</button>
+</div>
+    <div class="Home">
+        <h1>My Monthly Expence Tracker</h1>
+        <div class="total-section">
+    <hr>
+    <h3>💰 Total Expense</h3>
+    <h2>₹ <span id="totalAmount"></span></h2>
+</div>
+    <div class="input">
+        
+     <!-- <h1>My Monthly Expence Tracker</h1> -->
+        <!-- <div class="inputs"><input type="text"placeholder="Enter your Task" id="inp"
+        ></div> -->
+     <div class="item1">TITLE<input type="text" placeholder="Enter your item" id="inp1" ></div> 
+          <div class="item2">INR $ <input type="text" placeholder="Rupee" id="inp2" ></div> 
+         <div class="item3">DATE <input type="date" id="inp3"></div>
+         <label for="category"></label>
+
+<select id="category">
+    <option value="">Select Category</option>
+    <option value="Food">🍕 Food</option>
+    <option value="Travel">🚌 Travel</option>
+    <option value="Shopping">🛍️ Shopping</option>
+    <option value="Bills">💡 Bills</option>
+    <option value="Entertainment">🎬 Entertainment</option>
+    <option value="Education">📚 Education</option>
+    <option value="Health">🏥 Health</option>
+    <option value="Groceries"> 🛒 Groceries</option>
+    <option value="Rent">Room Rent</option>
+    <option value="Other">📦 Other</option>
+</select>
+         <button id="add">Add item</button>
+
+         </div>
+          
+       <h3>DATE--</h3>
+         <div class="output">
+            <div class="table-wrapper">
+            <table border="1" width="100%" cellspacing="0" class="expence-table">
+
+    <thead>
+        <tr style="background-color: grey;">
+            <th>TITLE</th>
+            <th>AMOUNT ₹</th>
+            <th>DATE</th>
+            <th>CATEGORY</th>
+            <th>ACTION</th>
+        </tr>
+    </thead>
+
+    <tbody id="expenseBody">
+        <!-- <tr>
+            <!-- <td>Sample</td>
+            <td>₹0</td>
+            <td>00/00/0000</td>
+            <td>
+           
+                <button id="btn2">Delete</button>
+            </td> -->
+        <!-- </tr>  -->
+    </tbody>
+
+</table>
+</div>
+
+<button id="doneBtn">Done For Today</button>
+         </div>
+
+         
+</div>
+<!-- <div id="historyContainer"> -->
+<div id="historySec">
+    <div class="container">
+    <h2>📅 My Monthly Expense History</h2>
+    <button id="clear">Clear All Storage</button>
+          <div class="monthTot">
+    <hr>
+    <h3>💰 Monthly Total Expense</h3>
+    <div class="balance">
+    <h2>₹ <span id="totalAmount">₹</span></h2>
+    </div>
+</div>
+
+<div class="table-wrapper">
+
+                <table border="1" width="100%" cellspacing="0" class="historyBody">
+
+    <thead>
+        <tr style="background-color: grey;">
+            <th>DATE</th>  
+            <th>TOTAL EXPENSE</th>
+       
+        </tr>
+    </thead>
+
+        <tbody id="historyBody">
+
+        </tbody>
+
+    </table>
+    </div>
+
+    </div>
+</div>
+
+<script src="dream2.js"></script>
+</body>
+</html>
